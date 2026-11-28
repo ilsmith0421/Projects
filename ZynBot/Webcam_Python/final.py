@@ -19,11 +19,11 @@ print("TOP OF FILE RAN", flush=True)
 # ----------------------------
 
 DROIDCAM_URLS = [
-    "http://192.168.4.26:4747/video",
-    "http://192.168.4.26:4747/mjpegfeed",
+    "http://YOUR_PHONE_IP:4747/video",
+    "http://YOUR_PHONE_IP:4747/mjpegfeed",
 ]
 
-VOSK_MODEL_PATH_WINDOWS = r"C:\Users\icicl\Desktop\ZynBot\Webcam_Python\vosk-model-small-en-us-0.15"
+VOSK_MODEL_PATH_WINDOWS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vosk-model-small-en-us-0.15")
 VOSK_MODEL_PATH_PI = "/home/pi/vosk-model-small-en-us-0.15"
 
 AUDIO_DEVICE_INDEX_WINDOWS = 14  # Microphone (DroidCam Virtual Audio)
@@ -52,7 +52,7 @@ TRIGGER_PULSE_SECONDS = 0.5
 REQUIRE_FACE_TO_FIRE = True
 FACE_HOLD_SECONDS = 0.75
 
-PI_HOST = "192.168.4.33"
+PI_HOST = "YOUR_PI_IP"
 PI_PORT = 5005
 ACK_TIMEOUT_SECONDS = 0.35
 SERVO_STEP_DEADBAND_DEG = 1

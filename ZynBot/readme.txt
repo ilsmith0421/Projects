@@ -64,7 +64,7 @@ Pi script
 Folder layout
 -------------
 Suggested Windows side layout:
-C:\Users\icicl\Desktop\ZynBot\
+C:\path\to\ZynBot\
     Webcam_Python\
         final.py
         vosk-model-small-en-us-0.15\
@@ -79,7 +79,7 @@ Windows setup
 -------------
 Open Command Prompt and go to the project folder:
 
-cd C:\Users\icicl\Desktop\ZynBot\Webcam_Python
+cd C:\path\to\ZynBot\Webcam_Python
 
 Create a virtual environment:
 
@@ -210,7 +210,7 @@ Vosk model path
 ---------------
 Your code expects the Windows model here:
 
-C:\Users\icicl\Desktop\ZynBot\Webcam_Python\vosk-model-small-en-us-0.15
+C:\path\to\ZynBot\Webcam_Python\vosk-model-small-en-us-0.15
 
 If your project is stored somewhere else, or if you rename the folder, you must update:
 
@@ -222,7 +222,7 @@ Pi network connection
 ---------------------
 The PC script sends messages to:
 
-PI_HOST = 192.168.4.33
+PI_HOST = YOUR_PI_IP
 PI_PORT = 5005
 
 The Pi script listens on:
@@ -240,7 +240,7 @@ How to run the current code for setup and debugging
    python3 pi_receiver.py
 
 2. On the Windows PC:
-   cd C:\Users\icicl\Desktop\ZynBot\Webcam_Python
+   cd C:\path\to\ZynBot\Webcam_Python
    venv\Scripts\activate
    python final.py
 
@@ -348,7 +348,7 @@ Troubleshooting
 Quick command summary
 ---------------------
 Windows:
-cd C:\Users\icicl\Desktop\ZynBot\Webcam_Python
+cd C:\path\to\ZynBot\Webcam_Python
 python -m venv venv
 venv\Scripts\activate
 
